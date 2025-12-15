@@ -96,11 +96,11 @@ spec:
       restartPolicy: Always
       volumes:
       - hostPath:
-          path: /var/lib/kubelet/pod-resources/kubelet.sock
+          path: /var/lib/k0s/kubelet/pod-resources/kubelet.sock
           type: "Socket"
         name: kubeletsocket
       - hostPath:
-          path: /var/lib/kubelet/cpu_manager_state
+          path: /var/lib/k0s/kubelet/cpu_manager_state
           type: "File"
         name: cpucheckpoint
       - hostPath:
