@@ -62,10 +62,10 @@ spec:
             memory: 50Mi
         volumeMounts:
         - name: devicesock
-          mountPath: /var/lib/kubelet/device-plugins
+          mountPath: /var/lib/k0s/kubelet/device-plugins
           readOnly: false
         - name: plugins-registry
-          mountPath: /var/lib/kubelet/plugins_registry
+          mountPath: /var/lib/k0s/kubelet/plugins_registry
           readOnly: false
         - name: config-volume
           mountPath: /etc/pcidp/
@@ -79,10 +79,10 @@ spec:
       volumes:
         - name: devicesock
           hostPath:
-            path: /var/lib/kubelet/device-plugins
+            path: /var/lib/k0s/kubelet/device-plugins
         - name: plugins-registry
           hostPath:
-            path: /var/lib/kubelet/plugins_registry
+            path: /var/lib/k0s/kubelet/plugins_registry
         - name: config-volume
           configMap:
             name: device-plugin-config
